@@ -1,4 +1,4 @@
-const API_URL = "https://mental-health-signal-qpkj.onrender.com";
+const API_URL = "https://mental-health-signal-qpkj.onrender.com/predict";
 
 // Score range from the page text (0-10). Change if your model differs.
 const SCORE_MIN = 0;
