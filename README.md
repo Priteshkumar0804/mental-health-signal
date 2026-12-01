@@ -4,11 +4,10 @@ An end-to-end Machine Learning web application that predicts a student's **menta
  
 A model trained with Scikit-learn is served through a **FastAPI** backend and used by a responsive **HTML, CSS and JavaScript** frontend.
  
-> **Disclaimer:** This project is for educational and informational purposes only. It is not a medical or psychological diagnostic tool, and it is not a substitute for professional assessment. If you are struggling, please talk to someone you trust or a qualified professional.
- 
+
 <p align="center">
-  <img src="docs/screenshots/form.png" width="48%" alt="Assessment form">
-  <img src="docs/screenshots/result.png" width="48%" alt="Prediction result">
+  <img src="images/mental-health-signal-home.png" width="48%" alt="Mental Health Signal Home Page">
+  <img src="images/mental-health-signal-result.png" width="48%" alt="Mental Health Signal Prediction Result">
 </p>
 <p align="center"><em>Assessment form (left) and predicted score (right)</em></p>
 ---
